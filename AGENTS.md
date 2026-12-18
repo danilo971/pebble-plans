@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Home-screen installation uses a manifest and static icons only; do not add app-shell service workers unless offline support is explicitly requested, to keep previews fresh.
